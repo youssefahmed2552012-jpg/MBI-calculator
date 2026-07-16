@@ -1,0 +1,17 @@
+a=input("Hello, What's your name? ")
+print("\n Welcome to BMI calculator,"+ a )
+input("\nInter your gender(Female-male): \n")
+b=(float(input("\nInter your weight(Kg): \n")))
+c=(float(input("\nInter your height(cm): \n")))
+d=((b*b)/c)
+if 21 < d <22:
+        print("\nYour body's weight is perfect,"+a+"."+"\n\nContinue like this.")
+elif d < 18.5:
+        print("\n Your body is slightly thin,"+a+"\n\n Y             1.Eating more food\n             \n2.Go to the gym ")
+elif 18.5 < d < 24:
+        print(" \n Your body is norm,"+a)
+elif 23.9 < d < 28:
+        print("\nYour body is slightly fat,"+a+"\nYou need to eat a little less.")
+elif 27.5 < d:
+        print("\n Your body is fat,"+a+". You can try:\n        1.Go to the gym\n        2.Eating less\n        3.Do more cardio(Walking,Jump Rope,running)")
+print("\n Thank you for using our app.")        
